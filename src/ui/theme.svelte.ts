@@ -4,7 +4,7 @@
 export type ThemeChoice = 'system' | 'dark' | 'light';
 
 const KEY = 'space-trader-theme';
-const COLORS = { dark: '#0b0e1a', light: '#f3f4f9' };
+const COLORS = { dark: '#121719', light: '#e9ebe9' };
 
 function read(): ThemeChoice {
   try {

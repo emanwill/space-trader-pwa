@@ -21,7 +21,7 @@ const iconDir = join(root, 'public', 'icons');
 const appIcon = join(root, 'reference', 'App.ico');
 
 // Background for opaque icons (maskable, apple-touch). Matches the manifest.
-const ICON_BG = '#0b0e1a';
+const ICON_BG = '#121719';
 
 const OPAQUE = new Set(['splash', 'moon', 'moongirl', 'destroyed', 'retire', 'find']);
 const SKIP_EXT = new Set(['.psp', '.jbf', '.jpg']); // splash.jpg duplicates splash.bmp

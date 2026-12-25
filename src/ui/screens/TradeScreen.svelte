@@ -384,7 +384,7 @@
     font-size: 0.92rem;
   }
   .item.ordered {
-    background: var(--accent-soft);
+    background: var(--surface-3);
   }
   .name {
     grid-area: name;
