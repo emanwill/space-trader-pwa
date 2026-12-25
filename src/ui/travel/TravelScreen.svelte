@@ -24,22 +24,18 @@
   const clicksLeft = $derived(travel.arrived ? 0 : (app.game?.clicks ?? 0));
   // The current round is on the encounter panel; don't repeat it in the log.
   const log = $derived(
-    travel.log.filter(
-      (e) =>
-        !(
-          encounter &&
-          e.kind === 'event' &&
-          (e.text === encounter.view.text || e.text === encounter.view.action)
-        ),
-    ),
+    travel.log
+      .filter(
+        (e) =>
+          !(
+            encounter &&
+            e.kind === 'event' &&
+            (e.text === encounter.view.text || e.text === encounter.view.action)
+          ),
+      )
+      .reverse(),
   );
   const here = $derived(app.game?.commander.currentSystem?.name ?? travel.to);
-
-  let logEl: HTMLElement | undefined = $state();
-  $effect(() => {
-    void travel.log.length;
-    logEl?.scrollTo({ top: logEl.scrollHeight });
-  });
 </script>
 
 <div
@@ -74,7 +70,7 @@
     </span>
   </header>
 
-  <div class="body" bind:this={logEl}>
+  <div class="body">
     {#if travel.encounter}
       <EncounterPanel
         round={travel.encounter}
