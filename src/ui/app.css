@@ -1,32 +1,32 @@
 :root {
   /* Dark (the default). */
-  --bg: #0b0e1a;
-  --surface: #151a2e;
-  --surface-2: #1d2440;
-  --surface-3: #283157;
-  --border: #2c3558;
-  --text: #e6e8f0;
-  --text-dim: #9aa1b8;
-  --text-faint: #7a83a3;
-  --accent: #f2c94c;
-  --accent-hover: #ffd866;
-  --accent-text: #1a1400;
-  --accent-soft: rgb(242 201 76 / 0.08);
-  --good: #5fd38d;
-  --bad: #ff6b6b;
-  --warn: #ffb347;
-  --link: #7fb8ff;
-  --wormhole: #c58cff;
+  --bg: #121719;
+  --surface: #222a2d;
+  --surface-2: #2b3437;
+  --surface-3: #353f42;
+  --border: #495457;
+  --text: #f5f4ef;
+  --text-dim: #c2cdce;
+  --text-faint: #aab7b9;
+  --accent: #ff9152;
+  --accent-hover: #ffab79;
+  --accent-text: #271507;
+  --accent-soft: rgb(255 145 82 / 0.08);
+  --good: #9fde88;
+  --bad: #ff909b;
+  --warn: #ffdb63;
+  --link: #91cdff;
+  --wormhole: #91cdff;
   --shadow: rgb(0 0 0 / 0.5);
-  --backdrop: rgb(4 6 14 / 0.7);
-  --map-bg: #0b0e1a;
-  --map-glow: #11162b;
+  --backdrop: rgb(9 12 13 / 0.7);
+  --map-bg: #121719;
+  --map-glow: #222c2e;
   --map-galaxy: rgb(255 255 255 / 0.015);
-  --map-system: #5c6690;
-  --map-system-near: #9cc4ff;
-  --map-range-fill: rgb(242 201 76 / 0.06);
-  --map-range: rgb(242 201 76 / 0.55);
-  --map-arrow: crimson;
+  --map-system: #849294;
+  --map-system-near: #f5f4ef;
+  --map-range-fill: rgb(255 145 82 / 0.06);
+  --map-range: rgb(255 145 82 / 0.7);
+  --map-arrow: var(--bad);
   --radius: 10px;
   --radius-sm: 6px;
   --gap: 0.75rem;
@@ -51,33 +51,33 @@
 
 /* Light: chosen in Options, or by the system when the choice is "System". */
 :root[data-theme='light'] {
-  --bg: #f3f4f9;
-  --surface: #ffffff;
-  --surface-2: #eaecf5;
-  --surface-3: #dce0ee;
-  --border: #c9cfe2;
-  --text: #151a2c;
-  --text-dim: #4a5270;
-  --text-faint: #5f6786;
-  --accent: #8f6400;
-  --accent-hover: #a87700;
+  --bg: #e9ebe9;
+  --surface: #fafbf9;
+  --surface-2: #e5eae8;
+  --surface-3: #dde3e1;
+  --border: #b9c3c1;
+  --text: #1c2526;
+  --text-dim: #455253;
+  --text-faint: #536063;
+  --accent: #a64010;
+  --accent-hover: #893307;
   --accent-text: #ffffff;
-  --accent-soft: rgb(143 100 0 / 0.1);
-  --good: #17803f;
-  --bad: #c0262d;
-  --warn: #a65400;
-  --link: #1c58b5;
-  --wormhole: #7a3dc2;
-  --shadow: rgb(20 24 40 / 0.18);
-  --backdrop: rgb(20 24 40 / 0.45);
-  --map-bg: #e8ebf5;
-  --map-glow: #ffffff;
+  --accent-soft: rgb(166 64 16 / 0.1);
+  --good: #326327;
+  --bad: #ad1c39;
+  --warn: #795600;
+  --link: #225d91;
+  --wormhole: #225d91;
+  --shadow: rgb(28 37 38 / 0.18);
+  --backdrop: rgb(28 37 38 / 0.45);
+  --map-bg: #e9ebe9;
+  --map-glow: #fafbf9;
   --map-galaxy: transparent;
-  --map-system: #8a93b5;
-  --map-system-near: #1c58b5;
-  --map-range-fill: rgb(143 100 0 / 0.08);
-  --map-range: rgb(143 100 0 / 0.6);
-  --map-arrow: #c0262d;
+  --map-system: #687577;
+  --map-system-near: #1c2526;
+  --map-range-fill: rgb(166 64 16 / 0.08);
+  --map-range: rgb(166 64 16 / 0.8);
+  --map-arrow: var(--bad);
 
   color-scheme: light;
 }
@@ -199,7 +199,7 @@ button.primary:hover:not(:disabled) {
 }
 
 button.danger {
-  border-color: #6b2b35;
+  border-color: var(--bad);
   color: var(--bad);
 }
 

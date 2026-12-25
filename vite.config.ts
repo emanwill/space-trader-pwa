@@ -7,7 +7,7 @@ import { defineConfig } from 'vitest/config';
 // If the app moves to its own domain, change this to '/'.
 const BASE = '/space-trader-pwa/';
 
-const BACKGROUND = '#0b0e1a';
+const BACKGROUND = '#121719';
 
 export default defineConfig({
   base: BASE,
